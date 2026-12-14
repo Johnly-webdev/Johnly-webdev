@@ -14,7 +14,7 @@
   <a href="https://linkedin.com/in/YOUR-LINKEDIN" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://leetcode.com/u/YOUR-LEETCODE" target="_blank">
+  <a href="https://leetcode.com/u/Johnlyl123" target="_blank">
     <img src="https://img.shields.io/badge/LeetCode-300%2B%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
   </a>
   <a href="mailto:YOUR-EMAIL@gmail.com">
@@ -40,10 +40,10 @@
 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
-| **[IntelliPrep](https://github.com/YOUR-USERNAME/IntelliPrep)** | GenAI & RAG-powered exam paper generator and study assistant built for the **Samsung Innovation Campus** capstone. | `Python` `RAG` `LLMs` `ML` |
-| **[Exodus](https://github.com/YOUR-USERNAME/YOUR-EXODUS-REPO)** | Full-stack previous year question (PYQ) bank and structured exam prep hub for university students. | `React` `Vite` `Node.js` `Express` `Prisma` |
-| **[Campus Print-Shop Automation](https://github.com/YOUR-USERNAME/YOUR-PRINT-REPO)** | Real-time print queue web app with dynamic UPI QR verification and a silent Windows local print agent. | `React` `Socket.io` `Node.js` `Windows Print Agent` |
-| **[CareSync](https://github.com/YOUR-USERNAME/YOUR-CARESYNC-REPO)** | Role-based Hospital OPD Management System handling patient queues, doctor schedules, and admin workflows. | `MERN` `MySQL` `REST API` |
+| **[IntelliPrep](https://github.com/Johnly-webdev/IntelliPrep)** | GenAI & RAG-powered exam paper generator and study assistant built for the **Samsung Innovation Campus** capstone. | `Python` `RAG` `LLMs` `ML` |
+| **[Exodus](https://github.com/Johnly-webdev/Exodus)** | Full-stack previous year question (PYQ) bank and structured exam prep hub for university students. | `React` `Vite` `Node.js` `Express` `Prisma` |
+| **[Campus Print-Shop Automation](https://github.com/Johnly-webdev/Campus-Print-Shop-Automation)** | Real-time print queue web app with dynamic UPI QR verification and a silent Windows local print agent. | `React` `Socket.io` `Node.js` `Windows Print Agent` |
+| **[CareSync](https://github.com/Johnly-webdev/CareSync)** | Role-based Hospital OPD Management System handling patient queues, doctor schedules, and admin workflows. | `MERN` `MySQL` `REST API` |
 
 ---
 
@@ -93,7 +93,7 @@
 </div>
 
 <div align="center">
-  <img src="https://leetcard.Johnlyl123/YOUR-LEETCODE?theme=nord&font=Fira%20Code&ext=heatmap" alt="LeetCode Stats" />
+  <img src="https://leetcard.jacoblin.cool/Johnlyl123?theme=nord&font=Fira%20Code&ext=heatmap" alt="LeetCode Stats" />
 </div>
 
 ---
