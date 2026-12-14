@@ -93,7 +93,7 @@
 </div>
 
 <div align="center">
-  <img src="https://leetcard.jacoblin.cool/Johnlyl123?theme=nord&font=Fira%20Code&ext=heatmap" alt="LeetCode Stats" />
+  <img src="https://leetcard.jacoblin.cool/Johnly123?theme=nord&font=Fira%20Code&ext=heatmap" alt="LeetCode Stats" />
 </div>
 
 ---
