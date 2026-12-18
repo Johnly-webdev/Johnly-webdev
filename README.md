@@ -82,14 +82,17 @@
 ---
 
 ### 📊 GitHub & Problem-Solving Stats
-
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=Johnly-webdev&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Johnly-webdev&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Johnly-webdev&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Johnly-webdev&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </div>
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=Johnly-webdev&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</div>
+
+<div align="center">
+  <img src="https://leetcard.jacoblin.cool/Johnly123?theme=nord&font=Fira%20Code&ext=heatmap" alt="LeetCode Stats" />
 </div>
 
 <div align="center">
